@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "bindings": [
+    {
+      "role": "roles/artifactregistry.writer",
+      "members": [
+        "serviceAccount:gh-actions-deployer@example-project.iam.gserviceaccount.com"
+      ]
+    },
+    {
+      "role": "roles/editor",
+      "members": [
+        "serviceAccount:legacy-dashboard@example-project.iam.gserviceaccount.com"
+      ]
+    }
+  ]
+}

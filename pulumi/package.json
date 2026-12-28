@@ -1,0 +1,17 @@
+{
+  "name": "gcp-github-oidc",
+  "version": "1.0.0",
+  "description": "Pulumi (TypeScript) module for keyless GitHub Actions authentication on GCP via OIDC",
+  "main": "index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pulumi/gcp": "^8.15.0",
+    "@pulumi/pulumi": "^3.145.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

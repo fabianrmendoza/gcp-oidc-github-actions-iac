@@ -1,0 +1,14 @@
+[
+  {
+    "name": "projects/example-project/serviceAccounts/ci-deployer@example-project.iam.gserviceaccount.com/keys/1111111111111111",
+    "keyType": "SYSTEM_MANAGED",
+    "validAfterTime": "2026-01-01T00:00:00Z",
+    "validBeforeTime": "2026-01-15T00:00:00Z"
+  },
+  {
+    "name": "projects/example-project/serviceAccounts/legacy-dashboard@example-project.iam.gserviceaccount.com/keys/2222222222222222",
+    "keyType": "USER_MANAGED",
+    "validAfterTime": "2024-06-15T12:00:00Z",
+    "validBeforeTime": "9999-12-31T23:59:59Z"
+  }
+]

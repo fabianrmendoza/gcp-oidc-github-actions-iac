@@ -1,0 +1,6 @@
+name: gcp-github-oidc
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+description: Keyless GitHub Actions authentication to GCP using Workload Identity Federation (OIDC) and least-privilege IAM.

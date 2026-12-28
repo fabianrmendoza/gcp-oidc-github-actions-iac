@@ -1,0 +1,10 @@
+project_id        = "my-gcp-project-id"
+github_repository = "my-org/my-service"
+allowed_branch    = "main"
+
+service_account_id = "gh-actions-deployer"
+
+iam_roles = [
+  "roles/artifactregistry.writer",
+  "roles/run.developer",
+]
